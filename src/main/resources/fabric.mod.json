@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "rendstone",
+	"version": "${version}",
+	"name": "Rendstone",
+	"description": "A mod for a redstone block that enable wireless redstone!",
+	"authors": [
+		"Aereox206"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/rendstone/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.aereox.rendstone.Rendstone"
+		],
+		"fabric-datagen": [
+			"net.aereox.rendstone.RendstoneDataGenerator"
+		],
+        "client": [
+            "net.aereox.rendstone.RendstoneClient"
+        ]
+	},
+	"mixins": [
+		"rendstone.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

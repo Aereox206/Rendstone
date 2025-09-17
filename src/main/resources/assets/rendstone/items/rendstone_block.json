@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "rendstone:block/rendstone_block"
+  }
+}

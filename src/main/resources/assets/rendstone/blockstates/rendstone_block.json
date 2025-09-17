@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "rendstone:block/rendstone_block"
+    }
+  }
+}
